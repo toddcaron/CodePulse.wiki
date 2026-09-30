@@ -14,3 +14,7 @@
 ## Token optimization
 * Can we leverage Caveman-type token optimization but build it into CodePulse?
 * How to handle very large contexts (code bases)? Should it break out work to sub agents? Generate reports in separate parts?
+
+## Grading Weights
+* Adjust grading weights after removing MFA
+* Fine-tune grading weights based on most important areas (TBD)
